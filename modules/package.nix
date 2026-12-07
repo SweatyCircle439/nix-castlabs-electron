@@ -1,19 +1,19 @@
 let
     sources = {
         x86_64-linux = {
-            url = "https://github.com/castlabs/electron-releases/releases/download/v45.2.1%2Bwvcus/electron-v45.2.1+wvcus-linux-x64.zip";
+            url = "https://github.com/castlabs/electron-releases/releases/download/v45.5.0%2Bwvcus/electron-v45.5.0+wvcus-linux-x64.zip";
             hash = "sha256-aExF9klOGaIXzKZXVLWdpaIkd2Gcrv5twor+cEK6fQ4=";
         };
         aarch64-linux = {
-            url = "https://github.com/castlabs/electron-releases/releases/download/v45.2.1%2Bwvcus/electron-v45.2.1+wvcus-linux-arm64.zip";
+            url = "https://github.com/castlabs/electron-releases/releases/download/v45.5.0%2Bwvcus/electron-v45.5.0+wvcus-linux-arm64.zip";
             hash = "sha256-I8nTmAWxqOcIXsMr9qA2Rq3/Ap1A+YnArUCnLCjV9/o=";
         };
         x86_64-darwin = {
-            url = "https://github.com/castlabs/electron-releases/releases/download/v45.2.1%2Bwvcus/electron-v45.2.1+wvcus-darwin-x64.zip";
+            url = "https://github.com/castlabs/electron-releases/releases/download/v45.5.0%2Bwvcus/electron-v45.5.0+wvcus-darwin-x64.zip";
             hash = "sha256-Joi7htMvFVmyJTaWVxeiLwtVPFsvuEpKMjvypXtW/TU=";
         };
         aarch64-darwin = {
-            url = "https://github.com/castlabs/electron-releases/releases/download/v45.2.1%2Bwvcus/electron-v45.2.1+wvcus-darwin-arm64.zip";
+            url = "https://github.com/castlabs/electron-releases/releases/download/v45.5.0%2Bwvcus/electron-v45.5.0+wvcus-darwin-arm64.zip";
             hash = "sha256-QXSsS6JODxOunvThPnKm5IA51xPPAgCTcuItedcks7I=";
         };
     };
@@ -38,7 +38,7 @@ in
         {
             packages.electron-castlabs = pkgs.buildFHSEnv {
                 pname = "electron";
-                version = "45.2.1";
+                version = "45.5.0";
                 targetPkgs =
                     pkgs: with pkgs; [
                         # source: https://github.com/srbinov/sidra/blob/main/nix/linux.nix
